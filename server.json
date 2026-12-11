@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.constructable/constructable",
+  "title": "Constructable",
+  "description": "Construction project management for GCs: RFIs, submittals, drawings, specs, and daily logs.",
+  "version": "1.0.1",
+  "websiteUrl": "https://constructable.ai/api-docs/mcp",
+  "repository": {
+    "url": "https://github.com/constructable-ai/mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://constructable.ai/constructable-logo-icon-dark.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.constructable.ai/mcp"
+    }
+  ]
+}
