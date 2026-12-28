@@ -21,6 +21,7 @@ The connection runs as the signed-in user, with that user's permissions. It cann
 - `list_organizations` lists the organizations the user can use with MCP, and whether the connection is read-only or write-capable. Call it first.
 - `search_constructable_schema` searches the Constructable GraphQL schema, so the assistant doesn't guess field names.
 - `query_graphql` runs a read-only GraphQL query as the user.
+- `get_project_photos` returns a project's photos as images, filtered by photo, album, daily log, or capture date.
 - `mutate_graphql` runs a GraphQL mutation as the user. It only appears when the user's role allows MCP writes.
 - `execute_constructable_script` runs a JavaScript function for multi-step reads, and writes when allowed.
 
@@ -75,3 +76,8 @@ In Cursor and other clients that support remote HTTP servers, add a server named
 
 - Docs: https://constructable.ai/api-docs/mcp
 - Support: support@constructable.ai
+- Security: see [SECURITY.md](SECURITY.md)
+
+## License
+
+The files in this repository are under the [MIT License](LICENSE). Constructable itself, including the hosted MCP server, is a commercial service covered by its [terms of service](https://constructable.ai/terms-of-service).
