@@ -43,7 +43,6 @@
       "Which submittals are waiting on the architect?"
     ],
     "composerIcon": "./icon.png",
-    "logo": "./icon.png",
-    "screenshots": []
+    "logo": "./icon.png"
   }
 }
