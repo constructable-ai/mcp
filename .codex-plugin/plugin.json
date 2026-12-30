@@ -23,6 +23,7 @@
   ],
   "icon": "./icon.png",
   "documentationUrl": "https://constructable.ai/api-docs/mcp",
+  "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "Constructable",
